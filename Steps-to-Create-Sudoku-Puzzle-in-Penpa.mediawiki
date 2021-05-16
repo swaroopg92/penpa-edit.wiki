@@ -1,5 +1,5 @@
-Welcome to the penpa-edit wiki!
-Here you can find a non-exhaustive list of Sudoku and Puzzle Types you can create in Penpa+.
+<p>Welcome to the penpa-edit wiki!</p>
+<p>Here you can find a non-exhaustive list of Sudoku and Puzzle Types you can create in Penpa+.</p>
 <!-- Generating Table of Contents -->
 __TOC__
 ==Sudokus==
