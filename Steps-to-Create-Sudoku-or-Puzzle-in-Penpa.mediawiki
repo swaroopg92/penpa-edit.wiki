@@ -5,11 +5,23 @@
 __TOC__
 ==Sudokus==
 ===Classic Sudoku===
+===Thermo Sudoku===
+===Killer Sudoku===
 ===Kropki Sudoku===
 ===Little Killer Sudoku===
 ===Arrow Sudoku===
 ===Consecutive Sudoku===
+===XV Sudoku===
+===Greater Than Sudoku===
+===Quadruple===
 ==Puzzles==
 ===Tapa===
+===Kakuro===
 ===Castle Wall===
 ===Pentominoes===
+===Sun and Moon===
+===Akari===
+===Hotaru Beam===
+===Pentopia===
+===Icebarn===
+===Battleships===
