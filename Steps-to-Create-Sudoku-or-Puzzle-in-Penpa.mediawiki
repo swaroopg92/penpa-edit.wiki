@@ -1,6 +1,6 @@
 <p>Welcome to the penpa-edit wiki!</p>
 <p>Here you can find a non-exhaustive list of Sudoku and Puzzle Types you can create in Penpa+.</p>
-<span style="color:red;">Under Construction! Please check back later</span>
+<span style="color:#FF0000"> This text will be red </span>
 <!-- Generating Table of Contents -->
 __TOC__
 ==Sudokus==
