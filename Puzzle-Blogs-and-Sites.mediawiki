@@ -11,6 +11,7 @@ __TOC__
 # <a href="https://meanderlawn.blogspot.com/"  target="_blank"> Αντώνης Λαλάτσας (meanderlawn) </a>
 # <a href="https://blog.livedoor.jp/bachelor_seal-puzzle"  target="_blank"> Bachelor Seal (livedoor)</a>
 # <a href="https://aoiatuage.com/" target="_blank"> Blue Atsuage (aoiatuage)</a>
+# <a href="https://bramcohen.github.io/Kersnap/" target="_blank"> Bram Cohen</a>
 # <a href="https://puzzleparasite.blogspot.com/"  target="_blank"> Bram de Laat (puzzleparasite)</a>
 # <a href="https://blog.vero.site/tag/logic-puzzle"  target="_blank"> Brian (BoundedErrorLog - Vero)</a>
 # <a href="https://canadapuzzleteam.wordpress.com/" target="_blank"> Canada Puzzle Team</a>
