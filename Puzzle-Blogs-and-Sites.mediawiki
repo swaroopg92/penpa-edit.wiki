@@ -38,8 +38,10 @@ __TOC__
 # <a href="https://deceptivepuzzles.wordpress.com/"  target="_blank"> Jamie (deceptivepuzzles)</a>
 # <a href="https://ihnnpuzzles.blogspot.com/"  target="_blank"> Jeffrey Bardon (ihnnpuzzles)</a>
 # <a href="https://jkpuzzles.wordpress.com/" target="_blank"> Jkpuzzles</a>
+# <a href="https://ekbm.blogspot.com/"  target="_blank"> Ken Endo </a>
 # <a href="https://kitkatksun48.wordpress.com/" target="_blank"> Kevin (kitkatksun48)</a>
 # <a href="http://lits-world.hatenablog.com/" target="_blank"> lits-world</a>
+# <a href="https://www.mindwielders.com/sudoku" target="_blank"> Lucy Audrin (mindwielders)</a>
 # <a href="https://madmahoganypuzzles.wordpress.com/" target="_blank"> Madhav (Madmahogany)</a>
 # <a href="https://www.mstang.xyz/blog/" target="_blank"> Mstang</a>
 # <a href="https://mspuzzles.wordpress.com/" target="_blank"> Mstang (mspuzzles)</a>
