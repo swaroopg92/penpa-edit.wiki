@@ -27,6 +27,7 @@ __TOC__
 # <a href="https://edderiofer.blogspot.co.uk/"  target="_blank"> Edderiofer </a>
 # <a href="https://ericfox53.blogspot.com/" target="_blank"> Eric Fox</a>
 # <a href="https://mathebau.rocks/index.html" target="_blank"> Fred Schneider (grandpascorpion)</a>
+# <a href="https://sudokuvariante.blogspot.com/" target="_blank"> Fred Stalder (sudokuvariante)</a>
 # <a href="https://lifeinsudoku.blogspot.com/" target="_blank"> Gaurav Kumar Jain (lifeinsudoku)</a>
 # <a href="https://www.gmpuzzles.com/blog/"  target="_blank"> GMPuzzles (Thomas Snyder and more - Art of Puzzles)</a>
 # <a href="https://sugarroad.blogspot.com/"  target="_blank"> Gorogoro (Sugarroad)</a>
