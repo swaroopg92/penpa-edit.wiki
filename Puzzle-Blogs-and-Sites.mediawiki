@@ -40,35 +40,35 @@ __TOC__
 # <a href="https://wa1729.blogspot.com/"  target="_blank"> Walker Anderson (wa1729)</a>
 
 ==Sites (Not in Order)==
-# <a href="https://www.worldpuzzle.org/  target="_blank"> World Puzzle Federation</a>
-# <a href="https://logicmastersindia.com/home/  target="_blank"> Logic Masters India</a>
-# <a href="https://puzz.link/db/  target="_blank"> Puzzlink</a>
-# <a href="https://www.wcpn.nl/  target="_blank"> World Class Puzzles from the Netherlands</a>
-# <a href="https://logic-masters.de/ target="_blank"> Logic Masters Deutschland</a>
-# <a href="https://sudokumaniacs.com/ target="_blank"> Rishi Puri (Sudokumaniacs) </a>
-# <a href="https://ukpuzzles.org/contests.php  target="_blank"> UK Puzzles</a>
-# <a href="https://www.janko.at/Raetsel/  target="_blank"> Angela and Otto Janko</a>
-# <a href="https://puzzlepicnic.com/  target="_blank"> PuzzlePicnic</a>
-# <a href="https://www.puzzle-heyawake.com/faq.php  target="_blank"> Logic Puzzles (Puzzles-puzzlename)</a>
-# <a href="https://www.conceptispuzzles.com/index.aspx  target="_blank"> Conceptis Puzzles</a>
-# <a href="https://www.websudoku.com/about.php  target="_blank"> Web Sudoku</a>
-# <a href="https://puzzles-jn.wixsite.com/puzzles  target="_blank"> Puzzles-jn</a>
-# <a href="https://www.argio-logic.net/  target="_blank"> Argio Logic</a>
-# <a href="https://www.sudokufans.org.cn/index.en.php  target="_blank"> Sudokufans</a>
-# <a href="https://sudokucup.com/  target="_blank"> Sudokucup</a>
-# <a href="http://fed-sudoku.eu/enindex.php?co=  target="_blank"> Fed Sudoku</a>
-# <a href="https://www.nytimes.com/puzzles/sudoku/hard  target="_blank"> New York Times Daily</a>
-# <a href="https://www.dailykillersudoku.com/  target="_blank"> DailyKillerSudoku</a>
-# <a href="https://www.killersudokuonline.com/  target="_blank"> killersudokuonline</a>
-# <a href="http://www.puzzleduel.club/  target="_blank"> Puzzle Duel</a>
-# <a href="https://www.puzzle-loop.com/  target="_blank"> Puzzle Loop</a>
-# <a href="https://simplydailypuzzles.com/daily-cryptic/  target="_blank"> Simply Daily Puzzles</a>
-# <a href="https://lovattspuzzles.com/online-puzzles-competitions/daily-cryptic-crossword/  target="_blank"> lovattspuzzles (Daily Cryptic Crossword)</a>
-# <a href="http://fifteensquared.net/  target="_blank"> Fifteen Squared</a>
-# <a href="https://www.ft.com/crossword target="_blank"> Financial Times Crossword</a>
-# <a href="https://www.theguardian.com/crosswords/series/cryptic  target="_blank"> The Guardian Cryptic</a>
-# <a href="https://www.theguardian.com/crosswords/series/quiptic  target="_blank"> The Guardian Quiptic</a>
-# <a href="https://puzzles.independent.co.uk/games/cryptic-crossword-independent/  target="_blank"> Puzzles Independent (Cryptic Crossword)</a>
+# <a href="https://www.worldpuzzle.org/"  target="_blank"> World Puzzle Federation</a>
+# <a href="https://logicmastersindia.com/home/" target="_blank"> Logic Masters India</a>
+# <a href="https://puzz.link/db/"  target="_blank"> Puzzlink</a>
+# <a href="https://www.wcpn.nl/"  target="_blank"> World Class Puzzles from the Netherlands</a>
+# <a href="https://logic-masters.de/" target="_blank"> Logic Masters Deutschland</a>
+# <a href="https://sudokumaniacs.com/" target="_blank"> Rishi Puri (Sudokumaniacs) </a>
+# <a href="https://ukpuzzles.org/contests.php"  target="_blank"> UK Puzzles</a>
+# <a href="https://www.janko.at/Raetsel/"  target="_blank"> Angela and Otto Janko</a>
+# <a href="https://puzzlepicnic.com/"  target="_blank"> PuzzlePicnic</a>
+# <a href="https://www.puzzle-heyawake.com/faq.php"  target="_blank"> Logic Puzzles (Puzzles-puzzlename)</a>
+# <a href="https://www.conceptispuzzles.com/index.aspx"  target="_blank"> Conceptis Puzzles</a>
+# <a href="https://www.websudoku.com/about.php"  target="_blank"> Web Sudoku</a>
+# <a href="https://puzzles-jn.wixsite.com/puzzles"  target="_blank"> Puzzles-jn</a>
+# <a href="https://www.argio-logic.net/"  target="_blank"> Argio Logic</a>
+# <a href="https://www.sudokufans.org.cn/index.en.php"  target="_blank"> Sudokufans</a>
+# <a href="https://sudokucup.com/"  target="_blank"> Sudokucup</a>
+# <a href="http://fed-sudoku.eu/enindex.php?co="  target="_blank"> Fed Sudoku</a>
+# <a href="https://www.nytimes.com/puzzles/sudoku/hard"  target="_blank"> New York Times Daily</a>
+# <a href="https://www.dailykillersudoku.com/"  target="_blank"> DailyKillerSudoku</a>
+# <a href="https://www.killersudokuonline.com/"  target="_blank"> killersudokuonline</a>
+# <a href="http://www.puzzleduel.club/"  target="_blank"> Puzzle Duel</a>
+# <a href="https://www.puzzle-loop.com/"  target="_blank"> Puzzle Loop</a>
+# <a href="https://simplydailypuzzles.com/daily-cryptic/"  target="_blank"> Simply Daily Puzzles</a>
+# <a href="https://lovattspuzzles.com/online-puzzles-competitions/daily-cryptic-crossword/"  target="_blank"> lovattspuzzles (Daily Cryptic Crossword)</a>
+# <a href="http://fifteensquared.net/"  target="_blank"> Fifteen Squared</a>
+# <a href="https://www.ft.com/crossword" target="_blank"> Financial Times Crossword</a>
+# <a href="https://www.theguardian.com/crosswords/series/cryptic"  target="_blank"> The Guardian Cryptic</a>
+# <a href="https://www.theguardian.com/crosswords/series/quiptic"  target="_blank"> The Guardian Quiptic</a>
+# <a href="https://puzzles.independent.co.uk/games/cryptic-crossword-independent/"  target="_blank"> Puzzles Independent (Cryptic Crossword)</a>
 
 ==Event Calendar==
-# <a href="https://www.janko.at/Puzzle-Events/index.php  target="_blank"> Sudoku/Puzzle Events Calendar</a>
+# <a href="https://www.janko.at/Puzzle-Events/index.php"  target="_blank"> Sudoku/Puzzle Events Calendar</a>
