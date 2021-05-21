@@ -84,7 +84,7 @@ __TOC__
 # <a href="https://puzsq.jp/main/index.php"  target="_blank"> Puzzle Square JP (puzsq.jp)</a>
 # <a href="https://www.wcpn.nl/"  target="_blank"> World Class Puzzles from the Netherlands</a>
 # <a href="https://logic-masters.de/" target="_blank"> Logic Masters Deutschland</a>
-# <a href="https://sudokumaniacs.com/" target="_blank"> Rishi Puri (Sudokumaniacs) </a>
+# <a href="https://sudokumaniacs.com/" target="_blank"> Sudokumaniacs (Rishi Puri)</a>
 # <a href="https://ukpuzzles.org/contests.php"  target="_blank"> UK Puzzles</a>
 # <a href="https://www.janko.at/Raetsel/"  target="_blank"> Angela and Otto Janko</a>
 # <a href="https://puzzlepicnic.com/"  target="_blank"> PuzzlePicnic</a>
