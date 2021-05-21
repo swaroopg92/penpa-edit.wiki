@@ -86,6 +86,7 @@ __TOC__
 # <a href="https://logic-masters.de/" target="_blank"> Logic Masters Deutschland</a>
 # <a href="https://sudokumaniacs.com/" target="_blank"> Sudokumaniacs (Rishi Puri)</a>
 # <a href="https://ukpuzzles.org/contests.php"  target="_blank"> UK Puzzles</a>
+# <a href="https://www.vint.ee/en-gb/games/#sudoku"  target="_blank"> Vint (TiiT Vunk and Others)</a>
 # <a href="https://www.janko.at/Raetsel/"  target="_blank"> Angela and Otto Janko</a>
 # <a href="https://puzzlepicnic.com/"  target="_blank"> PuzzlePicnic</a>
 # <a href="https://www.puzzle-heyawake.com/faq.php"  target="_blank"> Logic Puzzles (Puzzles-puzzlename)</a>
