@@ -6,6 +6,7 @@ __TOC__
 # <a href="https://akashdoulani.blogspot.com/" target="_blank"> Akash Doulani</a>
 # <a href="https://qzqxq.wordpress.com/"  target="_blank"> Anderson (qzqxq)</a>
 # <a href="https://solvetheunsolvable.wordpress.com/" target="_blank"> Ashish Kumar (solvetheunsolvable)</a>
+# <a href="https://www.facebook.com/spdu.au" target="_blank"> Australia/NewZealand Authors</a>
 # <a href="http://auxinpuzzle.blog.fc2.com/" target="_blank"> Auxin puzzle vault</a>
 # <a href="https://meanderlawn.blogspot.com/"  target="_blank"> Αντώνης Λαλάτσας (meanderlawn) </a>
 # <a href="https://blog.livedoor.jp/bachelor_seal-puzzle"  target="_blank"> Bachelor Seal (livedoor)</a>
@@ -20,6 +21,7 @@ __TOC__
 # <a href="https://beautifulthorns.wixsite.com/puzzlesforprogress" target="_blank"> Conflux (beautifulthorns, puzzlesforprogress)</a>
 # <a href="http://kurotento.blog.fc2.com/" target="_blank"> Crotent (kurotento)</a>
 # <a href="https://perplexible.com/"  target="_blank"> Dave (perplexible)</a>
+# <a href="https://thegriddle.net/" target="_blank"> David Millar (thegriddle)</a>
 # <a href="https://dj-puzzles.blogspot.com/" target="_blank"> D. Altizio (djmathman dj-puzzles)</a>
 # <a href="https://deusovi.github.io/" target="_blank"> Deusovi </a>
 # <a href="https://edderiofer.blogspot.co.uk/"  target="_blank"> Edderiofer </a>
@@ -54,6 +56,7 @@ __TOC__
 # <a href="https://rohanrao.blogspot.com/" target="_blank"> Rohan Rao</a>
 # <a href="https://hausigel.de/blog/"  target="_blank"> Roland Voigt (hausigel)</a>
 # <a href="https://feadoor.blogspot.com/" target="_blank"> Sam Cappleman-Lynes (feadoor)</a>
+# <a href="https://www.facebook.com/sedsudoku" target="_blank"> Sedho (sedsudoku) </a>
 # <a href="https://yureklis.wordpress.com/" target="_blank"> Serkan Yurekli</a>
 # <a href="https://swaroopg92.blogspot.com/" target="_blank"> Swaroop Guggilam (Get Set Go)</a>
 # <a href="https://tspuzzles.wordpress.com/'  target="_blank"> Tapio Saarinen (tspuzzles) </a>
@@ -92,6 +95,7 @@ __TOC__
 # <a href="https://www.killersudokuonline.com/"  target="_blank"> killersudokuonline</a>
 # <a href="http://www.puzzleduel.club/"  target="_blank"> Puzzle Duel</a>
 # <a href="https://www.puzzle-loop.com/"  target="_blank"> Puzzle Loop</a>
+# <a href="http://www.puzzlerace.org/"  target="_blank"> Puzzlerace</a>
 # <a href="https://simplydailypuzzles.com/daily-cryptic/"  target="_blank"> Simply Daily Puzzles</a>
 # <a href="https://lovattspuzzles.com/online-puzzles-competitions/daily-cryptic-crossword/"  target="_blank"> lovattspuzzles (Daily Cryptic Crossword)</a>
 # <a href="http://fifteensquared.net/"  target="_blank"> Fifteen Squared</a>
