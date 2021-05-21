@@ -9,6 +9,7 @@ __TOC__
 # <a href="https://meanderlawn.blogspot.com/"  target="_blank"> Αντώνης Λαλάτσας (meanderlawn) </a>
 # <a href="https://blog.livedoor.jp/bachelor_seal-puzzle"  target="_blank"> Bachelor Seal (livedoor)</a>
 # <a href="https://puzzleparasite.blogspot.com/"  target="_blank"> Bram de Laat (puzzleparasite)</a>
+# <a href="https://blog.vero.site/tag/logic-puzzle"  target="_blank"> Brian (BoundedErrorLog - Vero)</a>
 # <a href="https://chaosatthesky.wordpress.com/"  target="_blank"> Chaotic_iak (chaosatthesky)</a>
 # <a href="https://perplexible.com/"  target="_blank"> Dave (perplexible)</a>
 # <a href="https://edderiofer.blogspot.co.uk/"  target="_blank"> Edderiofer </a>
@@ -17,10 +18,13 @@ __TOC__
 # <a href="https://sugarroad.blogspot.com/"  target="_blank"> Gorogoro (Sugarroad)</a>
 # <a href="https://mathgrant.blogspot.com/" target="_blank"> Grant Fikes</a>
 # <a href="https://letssudoku.blogspot.com/" target="_blank"> Hemant Malani (letssudoku)</a>
+# <a href="https://jacoblance.wordpress.com/"  target="_blank"> Jacob Lance</a>
 # <a href="https://deceptivepuzzles.wordpress.com/"  target="_blank"> Jamie (deceptivepuzzles)</a>
 # <a href="https://ihnnpuzzles.blogspot.com/"  target="_blank"> Jeffrey Bardon (ihnnpuzzles)</a>
 # <a href="https://nbpuzzles.wordpress.com/"  target="_blank"> Nikolai Beluhov (nbpuzzles)</a>
 # <a href="https://mellowmelon.wordpress.com/"  target="_blank"> Palmer Mebane (mellowmelon)</a>
+# <a href="http://www.pavelspuzzles.com"  target="_blank"> Pavelspuzzles</a>
+# <a href="https://phenomist.wordpress.com/"  target="_blank"> Phenomist (Semi-long blog)</a>
 # <a href="https://prasannaseshadri.wordpress.com/" target="_blank"> Prasanna Seshadri</a>
 # <a href="https://puzzlemine.wordpress.com/"  target="_blank"> Puzzlemine</a>
 # <a href="https://www.funwithpuzzles.com/" target="_blank"> Rajesh Kumar (funwithpuzzles)</a>
@@ -38,6 +42,7 @@ __TOC__
 # <a href="https://tcollyer.blogspot.com/"  target="_blank"> Tom Collyer</a>
 # <a href="https://puzzleparade.blogspot.com/"  target="_blank"> Valvino (puzzleparade)</a>
 # <a href="https://wa1729.blogspot.com/"  target="_blank"> Walker Anderson (wa1729)</a>
+# <a href="https://zotmeister.livejournal.com/"  target="_blank"> Zotmeister</a>
 
 ==Sites (Not in Order)==
 # <a href="https://www.worldpuzzle.org/"  target="_blank"> World Puzzle Federation</a>
