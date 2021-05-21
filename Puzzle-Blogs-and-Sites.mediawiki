@@ -76,6 +76,7 @@ __TOC__
 # <a href="https://www.worldpuzzle.org/"  target="_blank"> World Puzzle Federation</a>
 # <a href="https://logicmastersindia.com/home/" target="_blank"> Logic Masters India</a>
 # <a href="https://puzz.link/db/"  target="_blank"> Puzzlink</a>
+# <a href="https://puzsq.jp/main/index.php"  target="_blank"> Puzzle Square JP (puzsq.jp)</a>
 # <a href="https://www.wcpn.nl/"  target="_blank"> World Class Puzzles from the Netherlands</a>
 # <a href="https://logic-masters.de/" target="_blank"> Logic Masters Deutschland</a>
 # <a href="https://sudokumaniacs.com/" target="_blank"> Rishi Puri (Sudokumaniacs) </a>
