@@ -6,40 +6,49 @@ __TOC__
 # <a href="https://akashdoulani.blogspot.com/" target="_blank"> Akash Doulani</a>
 # <a href="https://qzqxq.wordpress.com/"  target="_blank"> Anderson (qzqxq)</a>
 # <a href="https://solvetheunsolvable.wordpress.com/" target="_blank"> Ashish Kumar (solvetheunsolvable)</a>
+# <a href="http://auxinpuzzle.blog.fc2.com/" target="_blank"> Auxin puzzle vault</a>
 # <a href="https://meanderlawn.blogspot.com/"  target="_blank"> Αντώνης Λαλάτσας (meanderlawn) </a>
 # <a href="https://blog.livedoor.jp/bachelor_seal-puzzle"  target="_blank"> Bachelor Seal (livedoor)</a>
 # <a href="https://puzzleparasite.blogspot.com/"  target="_blank"> Bram de Laat (puzzleparasite)</a>
 # <a href="https://blog.vero.site/tag/logic-puzzle"  target="_blank"> Brian (BoundedErrorLog - Vero)</a>
 # <a href="https://chaosatthesky.wordpress.com/"  target="_blank"> Chaotic_iak (chaosatthesky)</a>
+# <a href="http://tibisukemaru.blog.fc2.com/" target="_blank"> Chibisukemaru Nikori (tibisukemaru)</a>
 # <a href="https://perplexible.com/"  target="_blank"> Dave (perplexible)</a>
 # <a href="https://edderiofer.blogspot.co.uk/"  target="_blank"> Edderiofer </a>
 # <a href="https://ericfox53.blogspot.com/" target="_blank"> Eric Fox</a>
 # <a href="https://lifeinsudoku.blogspot.com/" target="_blank"> Gaurav Kumar Jain (lifeinsudoku)</a>
+# <a href="https://www.gmpuzzles.com/blog/"  target="_blank"> GMPuzzles (Thomas Snyder and more - Art of Puzzles)</a>
 # <a href="https://sugarroad.blogspot.com/"  target="_blank"> Gorogoro (Sugarroad)</a>
 # <a href="https://mathgrant.blogspot.com/" target="_blank"> Grant Fikes</a>
 # <a href="https://letssudoku.blogspot.com/" target="_blank"> Hemant Malani (letssudoku)</a>
 # <a href="https://jacoblance.wordpress.com/"  target="_blank"> Jacob Lance</a>
 # <a href="https://deceptivepuzzles.wordpress.com/"  target="_blank"> Jamie (deceptivepuzzles)</a>
 # <a href="https://ihnnpuzzles.blogspot.com/"  target="_blank"> Jeffrey Bardon (ihnnpuzzles)</a>
+# <a href="https://jkpuzzles.wordpress.com/" target="_blank"> Jkpuzzles</a>
+# <a href="http://lits-world.hatenablog.com/" target="_blank"> lits-world</a>
+# <a href="https://madmahoganypuzzles.wordpress.com/" target="_blank"> Madhav (Madmahogany)</a>
 # <a href="https://nbpuzzles.wordpress.com/"  target="_blank"> Nikolai Beluhov (nbpuzzles)</a>
 # <a href="https://mellowmelon.wordpress.com/"  target="_blank"> Palmer Mebane (mellowmelon)</a>
 # <a href="http://www.pavelspuzzles.com"  target="_blank"> Pavelspuzzles</a>
+# <a href="http://kiiroipazuru.blog.fc2.com/" target="_blank"> Pencil Crow (kiiroipazuru)</a>
 # <a href="https://phenomist.wordpress.com/"  target="_blank"> Phenomist (Semi-long blog)</a>
 # <a href="https://prasannaseshadri.wordpress.com/" target="_blank"> Prasanna Seshadri</a>
 # <a href="https://puzzlemine.wordpress.com/"  target="_blank"> Puzzlemine</a>
+# <a href="https://pzdc.blog.fc2.com/" target="_blank"> pzdc</a>
 # <a href="https://www.funwithpuzzles.com/" target="_blank"> Rajesh Kumar (funwithpuzzles)</a>
 # <a href="https://ravimacherla.blogspot.com/" target="_blank"> Ravi Kumar Macherla</a>
 # <a href="https://rishipuri.blogspot.com/" target="_blank"> Rishi Puri</a>
 # <a href="https://maybepuzzles.com/" target="_blank"> Robert Vollmert </a>
 # <a href="https://rohanrao.blogspot.com/" target="_blank"> Rohan Rao</a>
 # <a href="https://hausigel.de/blog/"  target="_blank"> Roland Voigt (hausigel)</a>
+# <a href="https://feadoor.blogspot.com/" target="_blank"> Sam Cappleman-Lynes (feadoor)</a>
 # <a href="https://yureklis.wordpress.com/" target="_blank"> Serkan Yurekli</a>
 # <a href="https://swaroopg92.blogspot.com/" target="_blank"> Swaroop Guggilam (Get Set Go)</a>
 # <a href="https://tspuzzles.wordpress.com/'  target="_blank"> Tapio Saarinen (tspuzzles) </a>
 # <a href="https://roygbivpuzzles.wordpress.com/"  target="_blank"> Tawan Sunathvanichkul (roygbivpuzzles) </a>
 # <a href="https://motris.livejournal.com/" target="_blank"> Thomas Snyder (motrislivejournal)</a>
-# <a href="https://www.gmpuzzles.com/blog/"  target="_blank"> Thomas Snyder and more (GMPuzzles)</a>
 # <a href="https://tcollyer.blogspot.com/"  target="_blank"> Tom Collyer</a>
+# <a href="http://uramasyu.blog80.fc2.com/" target="_blank"> Ura Masyu</a>
 # <a href="https://puzzleparade.blogspot.com/"  target="_blank"> Valvino (puzzleparade)</a>
 # <a href="https://wa1729.blogspot.com/"  target="_blank"> Walker Anderson (wa1729)</a>
 # <a href="https://zotmeister.livejournal.com/"  target="_blank"> Zotmeister</a>
