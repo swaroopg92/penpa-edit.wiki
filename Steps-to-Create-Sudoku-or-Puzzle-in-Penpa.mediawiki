@@ -1,4 +1,6 @@
-<p><b>Under Construction! Please check back later.</b></p>
+```diff
++<p><b>Under Construction! Please check back later.</b></p>
+```
 <p>Here you can find a non-exhaustive list of Sudoku and Puzzle Types you can create in Penpa+.</p>
 <!-- Generating Table of Contents -->
 __TOC__
