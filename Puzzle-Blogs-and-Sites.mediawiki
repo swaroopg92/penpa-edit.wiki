@@ -3,7 +3,7 @@ __TOC__
 
 ==Blogs (Alphabetical Order)==
 # <a href="https://puzzles.paramesis.com/" target="_blank"> Adams Dan (puzzlesparamesis)</a>
-# <a href="https://akashdoulani.blogspot.com/" target="_blank"> Akash Doulani</a>
+# <a href="https://akashdoulani.blogspot.com/" target="_blank"> Akash Doulani (worldofsudoku)</a>
 # <a href="https://qzqxq.wordpress.com/"  target="_blank"> Anderson (qzqxq)</a>
 # <a href="https://solvetheunsolvable.wordpress.com/" target="_blank"> Ashish Kumar (solvetheunsolvable)</a>
 # <a href="https://www.facebook.com/spdu.au" target="_blank"> Australia/NewZealand Authors</a>
