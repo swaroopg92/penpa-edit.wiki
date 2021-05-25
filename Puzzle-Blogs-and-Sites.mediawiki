@@ -112,6 +112,7 @@ __TOC__
 # <a href="https://puzzles.independent.co.uk/games/cryptic-crossword-independent/"  target="_blank"> Puzzles Independent (Cryptic Crossword)</a>
 
 ==Event Calendar==
-# <a href="https://www.janko.at/Puzzle-Events/index.php"  target="_blank"> Sudoku/Puzzle Events Calendar</a>
+# <a href="https://tinyurl.com/e8hkwn78"  target="_blank"> Sudoku/Puzzle Events Calendar 1</a>
+# <a href="https://www.janko.at/Puzzle-Events/index.php"  target="_blank"> Sudoku/Puzzle Events Calendar 2</a>
 
 <p><i>Note:</i> Penpa+ is not affiliated with these sources. Please contact respective authors/sites for any further information. </p>
