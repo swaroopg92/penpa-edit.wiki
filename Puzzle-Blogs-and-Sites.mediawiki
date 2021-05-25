@@ -96,6 +96,7 @@ __TOC__
 # <a href="https://www.argio-logic.net/"  target="_blank"> Argio Logic</a>
 # <a href="https://www.sudokufans.org.cn/index.en.php"  target="_blank"> Sudokufans</a>
 # <a href="https://sudokucup.com/"  target="_blank"> Sudokucup</a>
+# <a href="http://wpc.puzzles.com/"  target="_blank"> USA Puzzle/Sudoku Championships</a>
 # <a href="http://fed-sudoku.eu/enindex.php?co="  target="_blank"> Fed Sudoku</a>
 # <a href="https://www.nytimes.com/puzzles/sudoku/hard"  target="_blank"> New York Times Daily</a>
 # <a href="https://www.dailykillersudoku.com/"  target="_blank"> DailyKillerSudoku</a>
