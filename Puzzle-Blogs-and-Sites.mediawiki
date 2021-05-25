@@ -78,14 +78,14 @@ __TOC__
 # <a href="https://zotmeister.livejournal.com/"  target="_blank"> Zotmeister</a>
 
 ==Sites (Not in Order)==
-# <a href="https://www.worldpuzzle.org/"  target="_blank"> World Puzzle Federation</a>
-# <a href="https://logicmastersindia.com/home/" target="_blank"> Logic Masters India</a>
+# <a href="https://www.worldpuzzle.org/"  target="_blank"> World Puzzle Federation (WPF)</a>
+# <a href="https://logicmastersindia.com/home/" target="_blank"> Logic Masters India (LMI)</a>
 # <a href="https://puzz.link/db/"  target="_blank"> Puzzlink</a>
 # <a href="https://puzsq.jp/main/index.php"  target="_blank"> Puzzle Square JP (puzsq.jp)</a>
-# <a href="https://www.wcpn.nl/"  target="_blank"> World Class Puzzles from the Netherlands</a>
-# <a href="https://logic-masters.de/" target="_blank"> Logic Masters Deutschland</a>
+# <a href="https://www.wcpn.nl/"  target="_blank"> World Class Puzzles from the Netherlands (WCPN)</a>
+# <a href="https://logic-masters.de/" target="_blank"> Logic Masters Deutschland (LMD)</a>
 # <a href="https://sudokumaniacs.com/" target="_blank"> Sudokumaniacs (Rishi Puri)</a>
-# <a href="https://ukpuzzles.org/contests.php"  target="_blank"> UK Puzzles</a>
+# <a href="https://ukpuzzles.org/contests.php"  target="_blank"> UK Puzzles (UKPA)</a>
 # <a href="https://www.vint.ee/en-gb/games/#sudoku"  target="_blank"> Vint (TiiT Vunk and Others)</a>
 # <a href="https://www.janko.at/Raetsel/"  target="_blank"> Angela and Otto Janko</a>
 # <a href="https://puzzlepicnic.com/"  target="_blank"> PuzzlePicnic</a>
