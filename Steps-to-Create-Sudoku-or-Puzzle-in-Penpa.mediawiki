@@ -29,7 +29,7 @@ __TOC__
 # Click on "Generate URL with answer check" button.
 # Click on "URL_short" button.
 # Press "CTRL+V" to paste the link and click on "Shorten".
-# Copy the shortened URL and save/share it.
+# Copy the shortened URL and Save/Share it.
 ===Thermo Sudoku===
 ===Killer Sudoku===
 ===Kropki Sudoku===
