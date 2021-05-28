@@ -19,7 +19,7 @@ __TOC__
 ## Select Style: Blue Color
 ## Enter your solution digits into the grid.
 # Click on "Share" button
-# Provide some puzzle info [Optional but Recommended] 
+# Provide some puzzle info (Optional but Recommended)
 ## Give some Title (e.g. Classic Sudoku (Theme - Boxes))
 ## Add author name
 ## Add rules
@@ -29,7 +29,7 @@ __TOC__
 # Click on "Generate URL with answer check" button.
 # Click on "URL_short" button.
 # Press "CTRL+V" to paste the link and click on "Shorten".
-# Your puzzle is ready to be shared.
+# Copy the shortened URL and save/share it.
 ===Thermo Sudoku===
 ===Killer Sudoku===
 ===Kropki Sudoku===
