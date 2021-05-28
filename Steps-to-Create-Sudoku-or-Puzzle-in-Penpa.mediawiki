@@ -7,13 +7,13 @@ __TOC__
 ==Sudokus==
 ===Classic Sudoku===
 # Click on "New grid / Update" button and set the Board type: "Sudoku" and then click on "New grid". Click on "Yes, Reset it" popup.
-# Select Edit: Problem [Shortcut: Press "F2"]
+# Select Edit: Problem [Shortcut: asd "F2"]
 # Select Mode: Sudoku
 # Select Sub: Normal
 # Select Style: Black Color
 # Enter your given digits into the grid.
 # Enabling Answer Check and Selecting User Preference Mode
-## Select Edit: Solution [Shortcut: Press "F3"]
+## Select Edit: Solution [Shortcut: asd "F3"]
 ## Select Mode: Sudoku
 ## Select Sub: Normal
 ## Select Style: Blue Color
