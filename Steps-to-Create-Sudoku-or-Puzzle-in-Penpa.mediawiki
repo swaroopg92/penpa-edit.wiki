@@ -53,10 +53,10 @@ __TOC__
 ## Select Mode: Line
 ## Select Sub: Normal
 ## Select Style: Green Color
-## Draw the Loop
+## Draw the Loop by dragging your mouse from center to center of the cells.
 # Click on "Share" button
 # Provide some puzzle info (Optional but Recommended)
-## Give some Title (e.g. Classic Sudoku (Theme - Boxes))
+## Give some Title (e.g. Masyu (Theme - Square))
 ## Add author name
 ## Add rules
 ## If you are trying to create a puzzle from some other source then please provide the Source URL to credit the origins.
