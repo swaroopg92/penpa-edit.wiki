@@ -41,6 +41,31 @@ __TOC__
 ===Quadruple===
 ==Puzzles==
 ===Tapa===
+===Masyu===
+# Click on "New grid / Update" button and set the Board type: "Square", Set your grid size in "Rows:" and "Columns:" and then click on "New grid". Click on "Yes, Reset it" popup.
+# Select Edit: Problem (Shortcut: press "F2")
+# Select Mode: Shape (Default is Circles, so a panel with circle choices will pop up)
+# Select Style: "Behind Lines"
+# Place your shapes into the grid (You can select in Panel or use keyboard shortcuts 1,2,3...)
+# [Optional Variant] - In case you need to use some shading, Select Mode: Surface
+# Enabling Answer Check and Selecting User Preference Mode
+## Select Edit: Solution (Shortcut: press "F3")
+## Select Mode: Line
+## Select Sub: Normal
+## Select Style: Green Color
+## Draw the Loop
+# Click on "Share" button
+# Provide some puzzle info (Optional but Recommended)
+## Give some Title (e.g. Classic Sudoku (Theme - Boxes))
+## Add author name
+## Add rules
+## If you are trying to create a puzzle from some other source then please provide the Source URL to credit the origins.
+# Click on "URL with answer check / Extra Options"
+# Under "AND" column, select the "Line - Green, Double" checkmark.
+# Click on "Generate URL with answer check" button.
+# Click on "URL_short" button.
+# Press "CTRL+V" to paste the link and click on "Shorten".
+# Copy the shortened URL and Save/Share it.
 ===Kakuro===
 ===Castle Wall===
 ===Pentominoes===
