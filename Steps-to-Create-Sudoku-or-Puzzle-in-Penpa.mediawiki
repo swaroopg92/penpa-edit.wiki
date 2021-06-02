@@ -42,7 +42,9 @@ __TOC__
 ==Puzzles==
 ===Tapa===
 ===Masyu===
-# Click on "New grid / Update" button and set the Board type: "Square", Set your grid size in "Rows:" and "Columns:" and then click on "New grid". Click on "Yes, Reset it" popup.
+# Click on "New grid / Update" button and set the Board type: "Square", Set your grid size in "Rows:" and "Columns:"
+# [Optional] Some may prefer dotted grid lines, in that case set "Gridlines:" to "Dotted Lines". Note - If you have already generated grid with solid lines and started putting clues, you can update your gridlines by using "Update display" button and without resetting your entire grid.
+# Click on "New grid". Click on "Yes, Reset it" popup.
 # Select Edit: Problem (Shortcut: press "F2")
 # Select Mode: Shape (Default is Circles, so a panel with circle choices will pop up)
 # Select Style: "Behind Lines"
