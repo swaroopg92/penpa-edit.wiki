@@ -69,7 +69,7 @@ __TOC__
 ## Place the solution digits
 # Click on "Share" button
 # Provide some puzzle info (Optional but Recommended)
-## Give some Title (e.g. Masyu (Theme - Square))
+## Give some Title (e.g. Nanro (Theme - LOL))
 ## Add author name
 ## Add rules
 ## If you are trying to create a puzzle from some other source then please provide the Source URL to credit the origins.
