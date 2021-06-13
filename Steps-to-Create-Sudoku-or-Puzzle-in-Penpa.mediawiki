@@ -46,6 +46,7 @@ __TOC__
 # Select Edit: Problem (Shortcut: press "F2")
 # Select Mode: Number
 # Select Sub: Tapa
+# Select Style: B (Black)
 # Place your tapa clues into the grid
 # Enabling Answer Check and Selecting User Preference Mode
 ## Select Edit: Solution (Shortcut: press "F3")
