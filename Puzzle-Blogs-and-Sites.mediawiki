@@ -65,6 +65,7 @@ __TOC__
 # <a href="https://feadoor.blogspot.com/" target="_blank"> Sam Cappleman-Lynes (feadoor)</a>
 # <a href="https://www.facebook.com/sedsudoku" target="_blank"> Sedho (sedsudoku) </a>
 # <a href="https://yureklis.wordpress.com/" target="_blank"> Serkan Yurekli</a>
+# <a href="https://sudokanard.blogspot.com/" target="_blank"> SudoKanard</a>
 # <a href="https://swaroopg92.blogspot.com/" target="_blank"> Swaroop Guggilam (Get Set Go)</a>
 # <a href="https://tspuzzles.wordpress.com/'  target="_blank"> Tapio Saarinen (tspuzzles) </a>
 # <a href="https://roygbivpuzzles.wordpress.com/"  target="_blank"> Tawan Sunathvanichkul (roygbivpuzzles) </a>
