@@ -10,6 +10,7 @@ __TOC__
 # <a href="http://auxinpuzzle.blog.fc2.com/" target="_blank"> Auxin puzzle vault</a>
 # <a href="https://meanderlawn.blogspot.com/"  target="_blank"> Αντώνης Λαλάτσας (meanderlawn) </a>
 # <a href="https://blog.livedoor.jp/bachelor_seal-puzzle"  target="_blank"> Bachelor Seal (livedoor)</a>
+# <a href="https://enigm-attic.blogspot.com/"  target="_blank"> Bastien Vial-Jaime (Enigmattic)</a>
 # <a href="https://aoiatuage.com/" target="_blank"> Blue Atsuage (aoiatuage)</a>
 # <a href="https://bramcohen.github.io/Kersnap/" target="_blank"> Bram Cohen</a>
 # <a href="https://puzzleparasite.blogspot.com/"  target="_blank"> Bram de Laat (puzzleparasite)</a>
