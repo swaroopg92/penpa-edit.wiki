@@ -1,5 +1,2 @@
-<details>
-<summary>Akari</summary>
-1. * 1
-1. * 2
-</details>
+1. assdf
+2. asdfas
