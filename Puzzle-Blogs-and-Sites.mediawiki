@@ -45,6 +45,7 @@ __TOC__
 # <a href="http://lits-world.hatenablog.com/" target="_blank"> lits-world</a>
 # <a href="https://www.mindwielders.com/sudoku" target="_blank"> Lucy Audrin (mindwielders)</a>
 # <a href="https://madmahoganypuzzles.wordpress.com/" target="_blank"> Madhav (Madmahogany)</a>
+# <a href="https://mark-sweep.blogspot.com/" target="_blank"> Mark Sweep (Frostini)</a>
 # <a href="https://www.mstang.xyz/blog/" target="_blank"> Mstang</a>
 # <a href="https://mspuzzles.wordpress.com/" target="_blank"> Mstang (mspuzzles)</a>
 # <a href="https://nbpuzzles.wordpress.com/"  target="_blank"> Nikolai Beluhov (nbpuzzles)</a>
