@@ -129,6 +129,8 @@ __TOC__
 # <a href="https://www.youtube.com/user/ScottStrosahl/videos"  target="_blank"> Scott Strosahl </a>
 # <a href="https://www.youtube.com/channel/UCHX1SYeqduyWWSYG7K7sFGA/videos"  target="_blank"> Sudokanard</a>
 # <a href="https://www.youtube.com/c/Sudoktor/videos"  target="_blank"> EliasKar (Sudoktor)</a>
+# <a href="https://www.youtube.com/c/zetamathdoespuzzles/videos"  target="_blank"> Zetamath does puzzles</a>
+# <a href="https://www.youtube.com/c/BremSter/videos"  target="_blank"> BremSter</a>
 
 ==Event Calendar==
 # <a href="https://tinyurl.com/e8hkwn78"  target="_blank"> Sudoku/Puzzle Events Calendar 1</a>
