@@ -110,6 +110,7 @@ __TOC__
 # <a href="http://www.puzzleduel.club/"  target="_blank"> Puzzle Duel</a>
 # <a href="https://www.puzzle-loop.com/"  target="_blank"> Puzzle Loop</a>
 # <a href="http://www.puzzlerace.org/"  target="_blank"> Puzzlerace</a>
+# <a href="https://www.puzzleu.com/stunew.shtml"  target="_blank"> Panthera </a>
 # <a href="https://simplydailypuzzles.com/daily-cryptic/"  target="_blank"> Simply Daily Puzzles</a>
 # <a href="https://lovattspuzzles.com/online-puzzles-competitions/daily-cryptic-crossword/"  target="_blank"> lovattspuzzles (Daily Cryptic Crossword)</a>
 # <a href="http://fifteensquared.net/"  target="_blank"> Fifteen Squared</a>
