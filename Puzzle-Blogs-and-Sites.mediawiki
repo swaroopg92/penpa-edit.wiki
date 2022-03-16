@@ -84,7 +84,7 @@ __TOC__
 
 ==Twitter (Coming Soon)==
 
-==Sites (Not in Order)==
+==Sites (Not in Alphabetical Order)==
 # <a href="https://www.worldpuzzle.org/"  target="_blank"> World Puzzle Federation (WPF)</a>
 # <a href="https://logicmastersindia.com/home/" target="_blank"> Logic Masters India (LMI)</a>
 # <a href="https://puzz.link/db/"  target="_blank"> Puzzlink</a>
@@ -121,7 +121,7 @@ __TOC__
 # <a href="https://www.theguardian.com/crosswords/series/quiptic"  target="_blank"> The Guardian Quiptic</a>
 # <a href="https://puzzles.independent.co.uk/games/cryptic-crossword-independent/"  target="_blank"> Puzzles Independent (Cryptic Crossword)</a>
 
-== Streaming Channels (Not in Order)==
+== Streaming Channels (Not in Alphabetical Order)==
 # <a href="https://www.youtube.com/c/CrackingTheCryptic/videos"  target="_blank"> Cracking The Cryptic (Mark and Simon - CTC)</a>
 # <a href="https://www.youtube.com/channel/UCen_KUSfhiNvdO42FZtg81A/videos"  target="_blank"> Unshackling Sudokus & Puzzles (Kishore and Ashish) </a>
 # <a href="https://www.youtube.com/c/SudokuManiacs/videos"  target="_blank"> SudokuManiacs (Rishi Puri)</a>
