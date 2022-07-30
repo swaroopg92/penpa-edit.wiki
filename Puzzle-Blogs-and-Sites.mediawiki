@@ -20,7 +20,7 @@ __TOC__
 # <a href="https://chaoticiak492.wordpress.com/" target="_blank"> Chaotic_iak (old blog)</a>
 # <a href="http://tibisukemaru.blog.fc2.com/" target="_blank"> Chibisukemaru Nikori (tibisukemaru)</a>
 # <a href="https://puzpao.blogspot.com/" target="_blank">  Chiel Beenhakker (bakpao/puzpao)</a>
-# <a href="https://mathebau.rocks/index.html" target="_blank"> Christian (mathebaurocks)</a>
+# <a href="https://mathebau.rocks/index.html" target="_blank"> Christian König (mathebaurocks)</a>
 # <a href="https://beautifulthorns.wixsite.com/puzzlesforprogress" target="_blank"> Conflux (beautifulthorns, puzzlesforprogress)</a>
 # <a href="http://kurotento.blog.fc2.com/" target="_blank"> Crotent (kurotento)</a>
 # <a href="https://perplexible.com/"  target="_blank"> Dave (perplexible)</a>
@@ -29,7 +29,7 @@ __TOC__
 # <a href="https://deusovi.github.io/" target="_blank"> Deusovi </a>
 # <a href="https://edderiofer.blogspot.co.uk/"  target="_blank"> Edderiofer </a>
 # <a href="https://ericfox53.blogspot.com/" target="_blank"> Eric Fox</a>
-# <a href="https://mathebau.rocks/index.html" target="_blank"> Fred Schneider (grandpascorpion)</a>
+# <a href="https://grandpascorpion.livejournal.com/" target="_blank"> Fred Schneider (grandpascorpion)</a>
 # <a href="https://sudokuvariante.blogspot.com/" target="_blank"> Fred Stalder (sudokuvariante)</a>
 # <a href="https://lifeinsudoku.blogspot.com/" target="_blank"> Gaurav Kumar Jain (lifeinsudoku)</a>
 # <a href="https://www.gmpuzzles.com/blog/"  target="_blank"> GMPuzzles (Thomas Snyder and more - Art of Puzzles)</a>
