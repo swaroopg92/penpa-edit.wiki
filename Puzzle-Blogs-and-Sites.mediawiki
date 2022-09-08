@@ -122,6 +122,7 @@ __TOC__
 # <a href="https://www.theguardian.com/crosswords/series/cryptic"  target="_blank"> The Guardian Cryptic</a>
 # <a href="https://www.theguardian.com/crosswords/series/quiptic"  target="_blank"> The Guardian Quiptic</a>
 # <a href="https://puzzles.independent.co.uk/games/cryptic-crossword-independent/"  target="_blank"> Puzzles Independent (Cryptic Crossword)</a>
+# <a href="https://missingdeck.net"  target="_blank"> Missing Deck (Sudokus)</a>
 
 == Streaming Channels (Not in Alphabetical Order)==
 # <a href="https://www.youtube.com/c/CrackingTheCryptic/videos"  target="_blank"> Cracking The Cryptic (Mark and Simon - CTC)</a>
